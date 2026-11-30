@@ -1,25 +1,25 @@
 # Weekly scan state — updated by lisa_sync.py.
 
 current_week:
-  week_of: '2026-11-23'
-  pages_total: 737
-  daily_target: 106
+  week_of: '2026-11-30'
+  pages_total: 749
+  daily_target: 107
   daily_counts:
-  - 649
-  - 657
-  - 661
-  - 662
-  - 678
-  - 710
-  - 737
+  - 749
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
   sources:
   - name: Google Search Console
     connected: true
-    last_pull: '2026-11-29T18:35:19Z'
+    last_pull: '2026-11-30T23:11:40Z'
   - name: Google Analytics 4
     connected: true
-    last_pull: '2026-11-29T18:35:19Z'
+    last_pull: '2026-11-30T23:11:40Z'
   - name: Shopify Admin API
     connected: true
-    last_pull: '2026-11-29T18:35:19Z'
+    last_pull: '2026-11-30T23:11:40Z'
   opportunities_discovered: 207
