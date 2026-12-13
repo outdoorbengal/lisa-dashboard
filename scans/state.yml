@@ -2,8 +2,8 @@
 
 current_week:
   week_of: '2026-12-07'
-  pages_total: 775
-  daily_target: 111
+  pages_total: 786
+  daily_target: 113
   daily_counts:
   - 763
   - 768
@@ -11,15 +11,15 @@ current_week:
   - 760
   - 774
   - 775
-  - 0
+  - 786
   sources:
   - name: Google Search Console
     connected: true
-    last_pull: '2026-12-12T10:09:48Z'
+    last_pull: '2026-12-13T10:10:10Z'
   - name: Google Analytics 4
     connected: true
-    last_pull: '2026-12-12T10:09:48Z'
+    last_pull: '2026-12-13T10:10:10Z'
   - name: Shopify Admin API
     connected: true
-    last_pull: '2026-12-12T10:09:48Z'
+    last_pull: '2026-12-13T10:10:10Z'
   opportunities_discovered: 214
